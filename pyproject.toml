@@ -1,19 +1,17 @@
-[tool.poetry]
+[project]
 name = "getshell"
 version = "0.5.2"
-description = "Web, bind and reverse shell generator"
-authors = ["dadevel <dadevel@disroot.org>"]
+description = ""
 license = "MIT"
 readme = "README.md"
-packages = [{include = "getshell"}]
+requires-python = ">=3.11"
+dependencies = [
+    "jinja2>=3.1.6",
+]
 
-[tool.poetry.scripts]
+[project.scripts]
 getshell = "getshell.main:main"
 
-[tool.poetry.dependencies]
-python = "^3.11"
-jinja2 = "^3.1.6"
-
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"

@@ -6,16 +6,10 @@ A collection of reverse, bind and web shells from all over the internet.
 
 ## Setup
 
-a) With [pipx](https://github.com/pypa/pipx).
+With [uv](https://github.com/astral-sh/uv).
 
 ~~~ bash
-pipx install git+https://github.com/dadevel/shells.git@main
-~~~
-
-b) With `pip`.
-
-~~~ bash
-pip install --user git+https://github.com/dadevel/shells.git@main
+uv tool install git+https://github.com/dadevel/shells.git@main
 ~~~
 
 ## Usage
